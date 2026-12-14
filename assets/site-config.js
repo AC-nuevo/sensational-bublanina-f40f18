@@ -8,6 +8,16 @@ window.ASUMIT_CONFIG = {
   instagramUrl: ""
 };
 
+// Google Ads global site tag.
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+gtag("js", new Date());
+gtag("config", "AW-18598008137");
+const googleAdsTag = document.createElement("script");
+googleAdsTag.async = true;
+googleAdsTag.src = "https://www.googletagmanager.com/gtag/js?id=AW-18598008137";
+document.head.appendChild(googleAdsTag);
+
 // Keep policy sections out of the main page flow until a visitor opens a policy link.
 const policyVisibilityStyle = document.createElement("style");
 policyVisibilityStyle.textContent = `
