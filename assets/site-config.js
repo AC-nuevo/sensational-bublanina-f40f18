@@ -3,7 +3,7 @@ window.ASUMIT_CONFIG = {
   whatsappNumber: "18494069227",
   companyPhone: "849 406 9227 / 829-422-6063",
   companyEmail: "info@asumitconstrucciones.com",
-  serviceArea: "República Dominicana",
+  serviceArea: "Santiago de los Caballeros y zona norte, RD",
   facebookUrl: "",
   instagramUrl: ""
 };
